@@ -1,0 +1,51 @@
+.form-demo {
+  max-width: 520px;
+}
+
+.demo-block {
+  margin-bottom: 28px;
+}
+
+.field-row {
+  margin-bottom: 10px;
+}
+
+input,
+select,
+button {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.stock-name input.ng-valid,
+.stock-code input.ng-valid,
+.stock-price input.ng-valid,
+select.ng-valid {
+  background-color: #c8f7c5;
+}
+
+.stock-name input.ng-invalid.ng-touched,
+.stock-code input.ng-invalid.ng-touched,
+.stock-price input.ng-invalid.ng-touched,
+select.ng-invalid.ng-touched {
+  background-color: #ffd3d3;
+}
+
+.error {
+  color: #c62828;
+  margin-bottom: 8px;
+}
+
+.confirm-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
